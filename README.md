@@ -255,6 +255,7 @@ Never miss a tutorial! Get weekly insights, updates, and bonus content straight 
 | [**metacareers**](https://www.metacareers.com/jobs?q=Postdoc) | Qatar National Research Fund fellowships. | International Funding |
 | [**scholarshipdb.net**](https://scholarshipdb.net/scholarships-in-Germany?q=Postdoctoral%20Computer%20Science&listed=Last%207%20days) | Qatar National Research Fund fellowships. | International Funding |
 | [**UTSC Postdoctoral Fellowship Program**](https://utsc.utoronto.ca/grad-edu/utsc-postdoctoral-fellowship-program) | The University of Toronto Scarborough (UTSC) Postdoctoral Fellowship Program (UTSC PFP) is designed to provide outstanding recent doctoral students with advanced training in their field of study. | International Funding |
+| [**workatailab**]([https://utsc.utoronto.ca/grad-edu/utsc-postdoctoral-fellowship-program](https://workatailab.com/)) | Every AI lab. Every open role. | International Funding |
 </details>
 
 <details> 
