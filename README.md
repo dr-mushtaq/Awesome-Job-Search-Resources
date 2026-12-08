@@ -137,6 +137,68 @@ Never miss a tutorial! Get weekly insights, updates, and bonus content straight 
 | [**DataLemur**](https://datalemur.com/) | SQL and data interview questions | Free |
 | [**StrataScratch**](https://www.stratascratch.com/) | Real data science interview problems | Free |
 | [**Exercism**](https://exercism.org/) | Free coding practice with human mentors | Free |
+| [**TrueUp**](https://trueup.io/) | Tech jobs at top companies and startups. | Jobs, Tech, Free |
+| [**Jobicy**](https://jobicy.com/) | Remote job board updated daily with opportunities worldwide. | Jobs, Remote, Free |
+| [**LinkedIn Jobs**](https://www.linkedin.com/jobs/) | Search job opportunities and connect with professionals who can refer you. | Jobs, Networking, Free |
+| [**We Work Remotely**](https://weworkremotely.com/) | One of the largest remote job boards for finding work worldwide. | Jobs, Remote, Free |
+| [**Himalayas**](https://himalayas.app/) | Remote jobs with salary details and company information. | Jobs, Remote, Salary, Free |
+| [**Working Nomads**](https://www.workingnomads.com/) | Curated remote job opportunities delivered by email. | Jobs, Remote, Free |
+| [**Idealist**](https://www.idealist.org/) | Find nonprofit and mission-driven job opportunities. | Jobs, Nonprofit, Free |
+| [**Welcome to the Jungle**](https://www.welcometothejungle.com/) | Discover startup jobs with detailed company culture profiles. | Jobs, Startups, Free |
+| [**4 Day Week**](https://4dayweek.io/) | Find jobs at companies offering four-day workweeks. | Jobs, Remote, Flexible Work |
+| [**Careerjet**](https://www.careerjet.com/) | Job search engine aggregating opportunities from multiple sources. | Jobs, Search Engine, Free |
+
+### Apply Faster
+
+| [**Simplify**](https://simplify.jobs/) | Autofill job applications and simplify the application process. | Jobs, Automation, Free |
+| [**Jobright AI**](https://jobright.ai/) | Find relevant job matches ranked against your resume. | Jobs, AI, Career |
+| [**Jobscan**](https://www.jobscan.co/) | Compare your resume with job descriptions and improve ATS compatibility. | Resume, ATS, Career |
+| [**Novorésumé**](https://novoresume.com/) | Create professional resumes using customizable templates and a free plan. | Resume, Career, Freemium |
+| [**Kickresume**](https://www.kickresume.com/) | Build professional resumes and cover letters using customizable templates. | Resume, Cover Letter, Freemium |
+| [**Careerflow**](https://careerflow.ai/) | Track job applications and optimize your LinkedIn profile. | Jobs, LinkedIn, AI |
+| [**Reactive Resume**](https://rxresu.me/) | Free open-source resume builder with no advertisements. | Resume, Open Source, Free |
+| [**OpenResume**](https://www.open-resume.com/) | Free resume builder and resume parser. | Resume, Career, Free |
+| [**LoopCV**](https://www.loopcv.io/) | Automate job searches and application workflows. | Jobs, Automation, AI |
+| [**Cake**](https://www.cake.me/) | Create resumes and explore job opportunities through one platform. | Resume, Jobs, Free |
+
+### Ace the Interview
+
+| [**Yoodli**](https://yoodli.ai/) | Practice interview answers aloud and receive speech feedback. | Interview, AI, Communication |
+| [**Hello Interview**](https://www.hellointerview.com/) | Learn system design and prepare for technical coding interviews. | Interview, System Design, Coding |
+| [**Pramp**](https://www.pramp.com/) | Practice mock interviews with other candidates. | Interview, Mock Interviews, Free |
+| [**Exponent**](https://www.tryexponent.com/) | Prepare for product management, engineering, and data interviews. | Interview, PM, Engineering |
+| [**Google Interview Warmup**](https://grow.google/certificates/interview-warmup/) | Practice interview questions using Google's free interview preparation tool. | Interview, AI, Free |
+| [**Final Round AI**](https://www.finalroundai.com/) | Practice AI-powered mock interviews and receive personalized feedback. | Interview, AI, Career |
+| [**Huru**](https://huru.ai/) | Practice job interviews with AI-powered mock interviews and feedback. | Interview, AI, Freemium |
+| [**DataLemur**](https://datalemur.com/) | Practice SQL and data interview questions from real companies. | Interview, SQL, Data Science |
+| [**StrataScratch**](https://www.stratascratch.com/) | Prepare for data science interviews with company-based coding questions. | Interview, Data Science, SQL |
+| [**Frontend Interview Handbook**](https://www.frontendinterviewhandbook.com/) | Study free front-end development interview questions and answers. | Interview, Frontend, Free |
+
+### Know Your Worth
+
+| [**H1BData**](https://h1bdata.info/) | Explore salary information from US H-1B visa filings. | Salary, USA, Visa Data |
+| [**MyVisaJobs**](https://www.myvisajobs.com/) | Research employer sponsorship information and salaries from visa records. | Salary, USA, Visa Sponsorship |
+| [**Paylab**](https://www.paylab.com/) | Compare average salaries across professions and countries. | Salary, Global, Free |
+| [**Salary Explorer**](https://www.salaryexplorer.com/) | Explore salary ranges for different jobs worldwide. | Salary, Global, Career |
+| [**TechPays**](https://techpays.com/) | Explore technology industry salaries across Europe. | Salary, Technology, Europe |
+| [**Jobted**](https://www.jobted.com/) | Find average salaries for thousands of job titles. | Salary, Career, Free |
+| [**O*NET Online**](https://www.onetonline.org/) | Explore US occupational wages, career information, and employment outlooks. | Career, Salary, USA, Free |
+| [**MIT Living Wage Calculator**](https://livingwage.mit.edu/) | Calculate living wage estimates based on your US county. | Salary, Cost of Living, USA |
+| [**Numbeo**](https://www.numbeo.com/) | Compare cost of living, housing, and expenses between cities. | Cost of Living, Global, Free |
+| [**Progression.fyi**](https://progression.fyi/) | Explore career progression frameworks and career ladders from tech companies. | Career, Growth, Technology |
+
+### Check the Company
+
+| [**The Org**](https://theorg.com/) | Explore organizational charts and company team structures. | Companies, Organization, Research |
+| [**Layoffs.fyi**](https://layoffs.fyi/) | Track layoffs across the technology industry. | Layoffs, Technology, Companies |
+| [**WARN Tracker**](https://warntracker.com/) | Explore company layoff notices from public WARN records. | Layoffs, USA, Company Research |
+| [**Layoffs Tracker**](https://layoffstracker.com/) | Monitor global layoffs and company workforce reductions. | Layoffs, Global, Companies |
+| [**Crunchbase**](https://www.crunchbase.com/) | Research company funding, investors, acquisitions, and business news. | Startups, Funding, Business Research |
+| [**Growjo**](https://growjo.com/) | Explore company growth estimates, employee counts, and business information. | Companies, Growth, Research |
+| [**Great Place to Work**](https://www.greatplacetowork.com/) | Discover certified workplaces and employee-rated company rankings. | Companies, Workplace, Reviews |
+| [**Similarweb**](https://www.similarweb.com/) | Analyze website traffic, audience insights, and competitor performance. | Analytics, Companies, Marketing |
+| [**CompaniesMarketCap**](https://companiesmarketcap.com/) | Explore and compare public companies by market capitalization. | Finance, Companies, Market Data |
+| [**TechCrunch**](https://techcrunch.com/) | Follow startup news, funding rounds, technology trends, and layoffs. | Tech News, Startups, Funding |
 </details>
 
 <details> 
