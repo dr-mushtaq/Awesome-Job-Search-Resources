@@ -148,7 +148,7 @@ Never miss a tutorial! Get weekly insights, updates, and bonus content straight 
 | [**4 Day Week**](https://4dayweek.io/) | Find jobs at companies offering four-day workweeks. | Jobs, Remote, Flexible Work |
 | [**Careerjet**](https://www.careerjet.com/) | Job search engine aggregating opportunities from multiple sources. | Jobs, Search Engine, Free |
 
-### Apply Faster
+Apply Faster
 
 | [**Simplify**](https://simplify.jobs/) | Autofill job applications and simplify the application process. | Jobs, Automation, Free |
 | [**Jobright AI**](https://jobright.ai/) | Find relevant job matches ranked against your resume. | Jobs, AI, Career |
@@ -161,7 +161,7 @@ Never miss a tutorial! Get weekly insights, updates, and bonus content straight 
 | [**LoopCV**](https://www.loopcv.io/) | Automate job searches and application workflows. | Jobs, Automation, AI |
 | [**Cake**](https://www.cake.me/) | Create resumes and explore job opportunities through one platform. | Resume, Jobs, Free |
 
-### Ace the Interview
+Ace the Interview
 
 | [**Yoodli**](https://yoodli.ai/) | Practice interview answers aloud and receive speech feedback. | Interview, AI, Communication |
 | [**Hello Interview**](https://www.hellointerview.com/) | Learn system design and prepare for technical coding interviews. | Interview, System Design, Coding |
@@ -174,7 +174,7 @@ Never miss a tutorial! Get weekly insights, updates, and bonus content straight 
 | [**StrataScratch**](https://www.stratascratch.com/) | Prepare for data science interviews with company-based coding questions. | Interview, Data Science, SQL |
 | [**Frontend Interview Handbook**](https://www.frontendinterviewhandbook.com/) | Study free front-end development interview questions and answers. | Interview, Frontend, Free |
 
-### Know Your Worth
+Know Your Worth
 
 | [**H1BData**](https://h1bdata.info/) | Explore salary information from US H-1B visa filings. | Salary, USA, Visa Data |
 | [**MyVisaJobs**](https://www.myvisajobs.com/) | Research employer sponsorship information and salaries from visa records. | Salary, USA, Visa Sponsorship |
@@ -187,7 +187,7 @@ Never miss a tutorial! Get weekly insights, updates, and bonus content straight 
 | [**Numbeo**](https://www.numbeo.com/) | Compare cost of living, housing, and expenses between cities. | Cost of Living, Global, Free |
 | [**Progression.fyi**](https://progression.fyi/) | Explore career progression frameworks and career ladders from tech companies. | Career, Growth, Technology |
 
-### Check the Company
+Check the Company
 
 | [**The Org**](https://theorg.com/) | Explore organizational charts and company team structures. | Companies, Organization, Research |
 | [**Layoffs.fyi**](https://layoffs.fyi/) | Track layoffs across the technology industry. | Layoffs, Technology, Companies |
