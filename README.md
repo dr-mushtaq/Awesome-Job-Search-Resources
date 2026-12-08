@@ -147,9 +147,6 @@ Never miss a tutorial! Get weekly insights, updates, and bonus content straight 
 | [**Welcome to the Jungle**](https://www.welcometothejungle.com/) | Discover startup jobs with detailed company culture profiles. | Jobs, Startups, Free |
 | [**4 Day Week**](https://4dayweek.io/) | Find jobs at companies offering four-day workweeks. | Jobs, Remote, Flexible Work |
 | [**Careerjet**](https://www.careerjet.com/) | Job search engine aggregating opportunities from multiple sources. | Jobs, Search Engine, Free |
-
-Apply Faster
-
 | [**Simplify**](https://simplify.jobs/) | Autofill job applications and simplify the application process. | Jobs, Automation, Free |
 | [**Jobright AI**](https://jobright.ai/) | Find relevant job matches ranked against your resume. | Jobs, AI, Career |
 | [**Jobscan**](https://www.jobscan.co/) | Compare your resume with job descriptions and improve ATS compatibility. | Resume, ATS, Career |
@@ -160,9 +157,6 @@ Apply Faster
 | [**OpenResume**](https://www.open-resume.com/) | Free resume builder and resume parser. | Resume, Career, Free |
 | [**LoopCV**](https://www.loopcv.io/) | Automate job searches and application workflows. | Jobs, Automation, AI |
 | [**Cake**](https://www.cake.me/) | Create resumes and explore job opportunities through one platform. | Resume, Jobs, Free |
-
-Ace the Interview
-
 | [**Yoodli**](https://yoodli.ai/) | Practice interview answers aloud and receive speech feedback. | Interview, AI, Communication |
 | [**Hello Interview**](https://www.hellointerview.com/) | Learn system design and prepare for technical coding interviews. | Interview, System Design, Coding |
 | [**Pramp**](https://www.pramp.com/) | Practice mock interviews with other candidates. | Interview, Mock Interviews, Free |
@@ -173,9 +167,6 @@ Ace the Interview
 | [**DataLemur**](https://datalemur.com/) | Practice SQL and data interview questions from real companies. | Interview, SQL, Data Science |
 | [**StrataScratch**](https://www.stratascratch.com/) | Prepare for data science interviews with company-based coding questions. | Interview, Data Science, SQL |
 | [**Frontend Interview Handbook**](https://www.frontendinterviewhandbook.com/) | Study free front-end development interview questions and answers. | Interview, Frontend, Free |
-
-Know Your Worth
-
 | [**H1BData**](https://h1bdata.info/) | Explore salary information from US H-1B visa filings. | Salary, USA, Visa Data |
 | [**MyVisaJobs**](https://www.myvisajobs.com/) | Research employer sponsorship information and salaries from visa records. | Salary, USA, Visa Sponsorship |
 | [**Paylab**](https://www.paylab.com/) | Compare average salaries across professions and countries. | Salary, Global, Free |
@@ -186,9 +177,6 @@ Know Your Worth
 | [**MIT Living Wage Calculator**](https://livingwage.mit.edu/) | Calculate living wage estimates based on your US county. | Salary, Cost of Living, USA |
 | [**Numbeo**](https://www.numbeo.com/) | Compare cost of living, housing, and expenses between cities. | Cost of Living, Global, Free |
 | [**Progression.fyi**](https://progression.fyi/) | Explore career progression frameworks and career ladders from tech companies. | Career, Growth, Technology |
-
-Check the Company
-
 | [**The Org**](https://theorg.com/) | Explore organizational charts and company team structures. | Companies, Organization, Research |
 | [**Layoffs.fyi**](https://layoffs.fyi/) | Track layoffs across the technology industry. | Layoffs, Technology, Companies |
 | [**WARN Tracker**](https://warntracker.com/) | Explore company layoff notices from public WARN records. | Layoffs, USA, Company Research |
