@@ -230,6 +230,7 @@ Never miss a tutorial! Get weekly insights, updates, and bonus content straight 
 
 | Title/Link | Description | Tags |
 |---|---|---|
+| [**Hireex**](https://hireex.ai/) | Keeps vacancies, application status and notes on your computer, with optional local matching against your profile. | Organization, Free, Self-hosted |
 | [**Huntr**](https://huntr.co/) | Visual job application tracker. | Organization, Free |
 | [**Teal**](https://www.tealhq.com/) | All-in-one job search manager. | Organization, Free |
 | [**JibberJobber**](https://www.jibberjobber.com/) | Career management CRM. | Organization, Free Tier |
