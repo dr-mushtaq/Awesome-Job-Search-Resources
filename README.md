@@ -30,11 +30,11 @@ We welcome suggestions and contributions to this list of awesome AI tools!
 ### ✅ How to Contribute
 
 1. **Fork** this repository.
-2. **Add your tool** in the appropriate category (alphabetically, if possible).
+2. **Add your Job Resource** in the appropriate category (alphabetically, if possible).
 3. Include the following details:
-   - Tool **Name** (with link)
+   - Resource **Name** (with link)
    - A **short description** (15–20 words)
-   - Relevant **Tags** (e.g., `Chatbot, Free, Web`)
+   - Relevant **Tags** (e.g., `Country name, PhD, Postdoc, etc`)
 4. Create a **Pull Request (PR)** with a clear title and description of your changes.
 
 ---
