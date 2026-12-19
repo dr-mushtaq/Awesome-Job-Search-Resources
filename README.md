@@ -187,6 +187,7 @@ Never miss a tutorial! Get weekly insights, updates, and bonus content straight 
 | [**Similarweb**](https://www.similarweb.com/) | Analyze website traffic, audience insights, and competitor performance. | Analytics, Companies, Marketing |
 | [**CompaniesMarketCap**](https://companiesmarketcap.com/) | Explore and compare public companies by market capitalization. | Finance, Companies, Market Data |
 | [**TechCrunch**](https://techcrunch.com/) | Follow startup news, funding rounds, technology trends, and layoffs. | Tech News, Startups, Funding |
+| [**Health Vietnam Jobs**](https://healthvietnam.com/jobs) | Vietnam healthcare job board and zero-auth Remote MCP (`https://healthvietnam.com/mcp`) listing 3,486 live clinical, pharmacy, nursing, and HealthTech openings across verified hospitals plus Vietnam 2026 gross-net salary, PIT, and BHXH calculators. | Jobs, Healthcare, Vietnam, MCP, Free |
 </details>
 
 <details> 
