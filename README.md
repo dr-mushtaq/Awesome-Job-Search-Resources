@@ -104,6 +104,7 @@ Never miss a tutorial! Get weekly insights, updates, and bonus content straight 
 | [**Canva Resume Builder**](https://www.canva.com/resumes/) | Professional resume templates. | Resume, Design, Free |
 | [**CoverDoc.ai**](https://coverdoc.ai/) | Generates personalized cover letters. | Cover Letter, AI, Free |
 | [**Overleaf**](https://www.overleaf.com/) | Online LaTeX editor great for building clean, professional resumes and cover letters. | Resume, Cover Letter, LaTeX, Free/Paid |
+| [**Resume Builder (Android)**](https://play.google.com/store/apps/details?id=com.play3rs.resumebuilder) | Android resume maker with ATS-friendly templates, cover letter and PDF export. Works offline, no account needed. | Resume, Cover Letter, Android, Free/Paid |
 </details>
 
 <details> 
