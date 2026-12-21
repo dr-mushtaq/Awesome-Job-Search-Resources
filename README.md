@@ -117,6 +117,7 @@ Never miss a tutorial! Get weekly insights, updates, and bonus content straight 
 | [**RemoteOK**](https://remoteok.com/) | Remote job listings. | Jobs, Remote, Free |
 | [**laboro**](https://laboro.co/search) | AI Agent to Auto-Apply ML Jobs | Jobs, AI job, Free |
 | [**work.mercor**](https://work.mercor.com/explore) | Mercor is an AI-powered recruiting and freelance work platform, especially prominent in the AI, data annotation, and intelligence engineering fields. You create an account once, upload your resume, and Mercor matches you to thousands of job opportunities globally | Jobs, AI job, Free |
+| [**AI Training Pay**](https://www.aitrainingpay.com/jobs) | Open AI training jobs (model evaluation, RLHF, data annotation, expert and language work) from 16 platforms, with each role's listed hourly pay. Free, no sign-up. | Jobs, AI job, Remote, Free |
 | [**tudelft**](https://careers.tudelft.nl/go/All-jobs/9021002/) | Find Postdoc and others job | Jobs, AI job, Free,Postdoc,PhD |
 | [**sciencecareers**](https://jobs.sciencecareers.org/) | Jobs in Science & Technology from Science Careers| Jobs, AI job, Free,Postdoc,Ph |
 | [**ATS Jobs MCP**](https://github.com/GeminiGeorge22/ats-jobs-mcp) | Open-source MCP server that lets an AI assistant pull new job postings since any date from Ashby, Greenhouse, Lever and SmartRecruiters job boards. | Jobs, AI Agent, MCP, Open Source |
