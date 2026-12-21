@@ -138,6 +138,7 @@ Never miss a tutorial! Get weekly insights, updates, and bonus content straight 
 | [**StrataScratch**](https://www.stratascratch.com/) | Real data science interview problems | Free |
 | [**Exercism**](https://exercism.org/) | Free coding practice with human mentors | Free |
 | [**TrueUp**](https://trueup.io/) | Tech jobs at top companies and startups. | Jobs, Tech, Free |
+| [**OpeningsFirst**](https://openingsfirst.com/) | New jobs from 150,000+ company career pages in the US and India, the day they are posted. | Jobs, Career pages, Free to browse, Paid pass for apply links |
 | [**Jobicy**](https://jobicy.com/) | Remote job board updated daily with opportunities worldwide. | Jobs, Remote, Free |
 | [**LinkedIn Jobs**](https://www.linkedin.com/jobs/) | Search job opportunities and connect with professionals who can refer you. | Jobs, Networking, Free |
 | [**We Work Remotely**](https://weworkremotely.com/) | One of the largest remote job boards for finding work worldwide. | Jobs, Remote, Free |
