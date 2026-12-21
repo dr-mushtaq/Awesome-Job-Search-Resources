@@ -124,6 +124,7 @@ Never miss a tutorial! Get weekly insights, updates, and bonus content straight 
 | [**Wellfound**](https://wellfound.com/) | Startup jobs, salary shown upfront | Free |
 | [**Remote OK**](https://remoteok.com/) | Remote tech jobs, worldwide | Free |
 | [**We Work Remotely**](https://weworkremotely.com/) | The biggest remote job board | Free |
+| [**Second Summit**](https://secondsummit.ai/) | Job board for experienced professionals, with daily matches scored against a resume and free tools. | Jobs, Experienced, Free |
 | [**New Grad Positions**](https://github.com/SimplifyJobs/New-Grad-Positions) | New grad roles, updated daily | Free |
 | [**Huntr**](https://www.huntr.co/) | Track every application in one board | Free |
 | [**Teal**](https://www.tealhq.com/) | Job tracker plus resume keyword matching | Free |
