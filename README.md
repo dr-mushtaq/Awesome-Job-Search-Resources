@@ -187,6 +187,7 @@ Never miss a tutorial! Get weekly insights, updates, and bonus content straight 
 | [**Similarweb**](https://www.similarweb.com/) | Analyze website traffic, audience insights, and competitor performance. | Analytics, Companies, Marketing |
 | [**CompaniesMarketCap**](https://companiesmarketcap.com/) | Explore and compare public companies by market capitalization. | Finance, Companies, Market Data |
 | [**TechCrunch**](https://techcrunch.com/) | Follow startup news, funding rounds, technology trends, and layoffs. | Tech News, Startups, Funding |
+| [**Sottava**](https://sottava.com/) | Tech jobs read hourly from about 2,450 companies' own hiring systems, showing when each job was really posted. | Jobs, Tech, Europe, Remote, Free |
 </details>
 
 <details> 
