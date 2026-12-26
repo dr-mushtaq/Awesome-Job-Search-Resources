@@ -21,6 +21,13 @@ You can support this project by becoming a sponsor on  **Gumroad:** —  📧 [G
 Every contribution — big or small — helps sustain the development of **AI tools and Resources**, **AI-driven educational resources**, and **data science tools**.  
 Thank you for your generous support! 🌟
 
+## Quick Start Checklist with Links
+
+- Subscribe to [Couresesteach on YouTube](https://www.youtube.com/watch?v=A6KWIhgiyKc) and review the [course playlist](https://www.youtube.com/watch?v=A6KWIhgiyKc).
+- Read and Contribute in Machine Learning Notes [ Machine Learning Notes](https://docs.google.com/document/d/1IjiHsh8Q9ldiCMEkEJqfpArfRm_sPAy-N9pNmnSHASY/edit?usp=sharing).
+- Success Stories [Machine Learning!](https://coursesteach.com/course/view.php?id=6) to Solve quiz and find extr resources
+- Machine Leanring Diagram [Diagram!](https://github.com/dr-mushtaq/Machine-Learning/blob/master/Diagram.md) 
+
 
 
 ## 🤝 Contributing
