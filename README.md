@@ -146,6 +146,7 @@ Never miss a tutorial! Get weekly insights, updates, and bonus content straight 
 | [**Exercism**](https://exercism.org/) | Free coding practice with human mentors | Free |
 | [**TrueUp**](https://trueup.io/) | Tech jobs at top companies and startups. | Jobs, Tech, Free |
 | [**Jobicy**](https://jobicy.com/) | Remote job board updated daily with opportunities worldwide. | Jobs, Remote, Free |
+| [**JobList.io**](https://joblist.io/) | Search job openings across 12 career-specific boards, with filters for location and remote work and advertised salaries. | Jobs, Remote, Salary, Free |
 | [**LinkedIn Jobs**](https://www.linkedin.com/jobs/) | Search job opportunities and connect with professionals who can refer you. | Jobs, Networking, Free |
 | [**We Work Remotely**](https://weworkremotely.com/) | One of the largest remote job boards for finding work worldwide. | Jobs, Remote, Free |
 | [**Himalayas**](https://himalayas.app/) | Remote jobs with salary details and company information. | Jobs, Remote, Salary, Free |
