@@ -148,6 +148,7 @@ Never miss a tutorial! Get weekly insights, updates, and bonus content straight 
 | [**Jobicy**](https://jobicy.com/) | Remote job board updated daily with opportunities worldwide. | Jobs, Remote, Free |
 | [**LinkedIn Jobs**](https://www.linkedin.com/jobs/) | Search job opportunities and connect with professionals who can refer you. | Jobs, Networking, Free |
 | [**We Work Remotely**](https://weworkremotely.com/) | One of the largest remote job boards for finding work worldwide. | Jobs, Remote, Free |
+| [**FreshRemoteRoles**](https://freshremoteroles.com/) | Fully remote jobs checked before listing, updated daily from company career pages with direct applications to employers. | Jobs, Remote, Free |
 | [**Himalayas**](https://himalayas.app/) | Remote jobs with salary details and company information. | Jobs, Remote, Salary, Free |
 | [**Working Nomads**](https://www.workingnomads.com/) | Curated remote job opportunities delivered by email. | Jobs, Remote, Free |
 | [**Idealist**](https://www.idealist.org/) | Find nonprofit and mission-driven job opportunities. | Jobs, Nonprofit, Free |
